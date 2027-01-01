@@ -1,0 +1,158 @@
+Package: lumen-ai
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), python3, python3-pyqt6, python3-dbus, python3-gi
+Recommends: python3-venv, pipewire-bin, kde-spectacle, pandoc, poppler-utils
+Breaks: lumen-desktop (<< 1.19)
+Replaces: lumen-desktop (<< 1.19)
+Filename: pool/main/lumen-ai_1.57_all.deb
+Size: 29920
+MD5sum: 9a47ec4f8b09f0b45d83377f1c1c3303
+SHA1: 0326cf81aeb37f9c47a2f9a7c3e07ff64969af6e
+SHA256: b634820d6b4044985e2163df98c36ec2d8f83c7cfb8bf71279b85252cfa341bd
+SHA512: 6b1987802010745dae715d6fe675845493db6c82a83f538ac2bfc1ebe7fde2f46e6549d184ca845d6fceee9860e3c10fb7e0492f125f58a16bdf7026701494db
+Description: Lumen OS - AI asistent
+ AI asistent pro Lumen OS (Win+C), ktery pracuje s Ollamou: odpovida na dotazy,
+ ovlada system s potvrzenim, pracuje s oznacenym textem, snimkem obrazovky
+ a prilozenymi dokumenty. Umi i hlasove zadavani (rozpoznavani reci v pocitaci)
+ a pomaha v aplikacich: LibreOffice, Kate, GIMP, Krita, titulky pro Kdenlive a VLC.
+
+Package: lumen-browser
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: web
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), firefox-esr, python3
+Recommends: firefox-esr-l10n-cs
+Filename: pool/main/lumen-browser_1.57_all.deb
+Size: 9412
+MD5sum: 521fb986ce86392d5ae8fff276d9b39d
+SHA1: 8c6e645516c9769bdf79dfdcf1e93e31e7b46b19
+SHA256: 6976adb2cb4d654075fa76fae8aa6bd5d52b707df7b5a4dc117d21f0ce9a60e8
+SHA512: 02fe215cc1505e383fd3310c99884bf01eefd179386443aaafd6453914b828755ab8ce64a87b388e4de23e0f016ef437fc8bb0b1369e54b31745f889190642d8
+Description: Lumen OS - Prohlizec (zkusebni): Firefox s funkcemi Brave
+ Firefox ESR s vlastnim profilem a nastavenim jako Brave: blokovani reklam a sledovacu (uBlock Origin),
+ prisna ochrana soukromi, jen HTTPS, bez telemetrie a sponzorovaneho obsahu, Brave Search,
+ svisle karty, kontejnery, AI panel napojeny na mistni AI Lumen OS a import z Brave.
+ Aktualizace chodi od Debianu a Mozilly; nastaveni pres firemni pravidla (policies.json).
+
+Package: lumen-desktop
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: python3, python3-pyqt6, ufw, pciutils, curl, python3-yaml, nftables
+Recommends: lumen-ai, lumen-quick, lumen-remote, python3-qrcode, kde-spectacle, konsole, snapper, btrfs-progs, timeshift, mat2, kde-config-flatpak, apt-config-icons, libglib2.0-bin, poppler-utils, xdg-user-dirs, tesseract-ocr, tesseract-ocr-ces
+Replaces: lumen-ai (<< 1.54), lumen-browser (<< 1.54), lumen-orbit (<< 1.54), lumen-quick (<< 1.54)
+Filename: pool/main/lumen-desktop_1.57_all.deb
+Size: 6344916
+MD5sum: ad91f40eeb66647a18f75b47512bf727
+SHA1: 55b89efddca83904cd7175e20040aa9a75aa723e
+SHA256: 01091697b7993294c402760f6e9c705e0a70fea4898667479aba869cded5bffa
+SHA512: 0dc9bd5eb25d8ee52b7b6b027d269238db17ec8f22525ae92bf49abc7445140b508098dd31a988ab9d7b812cae9f8f5261709396311002536305159b3a8892e1
+Description: Lumen OS - prostredi, nastaveni a nastroje
+ Rozlozeni plochy (horni lista a spodni panel), nabidka systemu,
+ Lumen Centrum, pruvodce prvnim spustenim, snimky systemu pred aktualizaci
+ a vychozi nastaveni KDE Plasma pro Lumen OS.
+
+Package: lumen-link
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), python3, python3-pyqt6, python3-dbus, python3-gi, openssl, xdg-user-dirs
+Recommends: bluez, wl-clipboard
+Filename: pool/main/lumen-link_1.57_all.deb
+Size: 15144
+MD5sum: e8236fbe3d94f1a277eac34a44297c3a
+SHA1: 16e0cc0c3eb9ff392b92d5b274fe91ea7829bfb4
+SHA256: 4b690927a8a23c306bcd5a14033038fc9df49fe0b0154a20a29030ebd00fa3f7
+SHA512: c910f5c125029ee2bf8d814628b8aad553ceae87063857d549d9b65e23f2f577a998280267a3112d8021139e28c385fb9b903f81741cb1723484bf4f2811fac2
+Description: Lumen OS - Lumen Link (propojeni s telefonem)
+ Propojeni s telefonem nebo tabletem s aplikaci Launcher: sdilena schranka,
+ posilani souboru obema smery, AI asistent z telefonu (Ollama na pocitaci),
+ rozezvoneni telefonu a stav baterie. Pres Wi-Fi (sifrovane TLS) nebo Bluetooth.
+
+Package: lumen-orbit
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), plasma-workspace, python3
+Recommends: wireplumber, pipewire-bin, libnotify-bin, libglib2.0-bin, wl-clipboard, kdialog, plasma-systemmonitor, rfkill
+Filename: pool/main/lumen-orbit_1.57_all.deb
+Size: 36792
+MD5sum: c7366ffced399e057e979f158c1a8681
+SHA1: 7247bb39ec966c6e8326d25bffc9ffa009f5fdb3
+SHA256: 8e70108c94db82cd77f2787223215eae1ad474bd8e789b98c21df80d683fe21f
+SHA512: 831aeb7f824e67514cb796492d865a0274910a6c9185010e0e896d5c33e3833ae36eff57012307cc2117140470460ab1f89dc9121000811cb092a13c5d630894
+Description: Lumen OS - Orbit (dock s aplikacemi a zivymi dlazdicemi)
+ Jeden pruh s pripnutymi a spustenymi aplikacemi a zivymi dlazdicemi: hodiny, hudba,
+ pocasi, vytizeni systemu, poznamka, ukoly, minutka, hlasitost, baterie a AI asistent.
+ Jde pouzit jako plovouci dock (Lumen Centrum -> Vzhled) i jako widget na plose.
+ Styly: podle systemu, tmavy, svetly, sklo, pulnoc.
+
+Package: lumen-quick
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), python3, python3-pyqt6, python3-qrcode
+Recommends: brightnessctl, wireplumber, bluez, rfkill
+Breaks: lumen-desktop (<< 1.17)
+Replaces: lumen-desktop (<< 1.17)
+Filename: pool/main/lumen-quick_1.57_all.deb
+Size: 24752
+MD5sum: 4faf0e69a73ad9d3adecfa9051a206d4
+SHA1: 1264f3c8e2869f29ce907790d55d3b5c07733d4a
+SHA256: 0c819316cadd971652908a2983c096415ae619000965618348c5fb405e6011e6
+SHA512: d8079f653dd171a99b096b170a7b1437edcdd2a52650707574b1ffea091548141bc79d6651695603edd8377405853d90b4a488ff0135970b2dc157e997636154
+Description: Lumen OS - Ovladaci centrum v horni liste
+ Ovladaci centrum jako v macOS: Wi-Fi, Bluetooth, jas, hlasitost, rezim v letadle, Nerusit, tmavy rezim,
+ automaticky vzhled, nocni svetlo, sporic energie, VPN, snimek obrazovky, sdileni souboru
+ a sdileni Wi-Fi pres QR kod.
+
+Package: lumen-remote
+Architecture: all
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: lumen-desktop (>= 1.57), python3, python3-pyqt6, krfb, krdc
+Filename: pool/main/lumen-remote_1.57_all.deb
+Size: 3420
+MD5sum: 9336961ecb14debb27d37e8033eda32e
+SHA1: 1f08ed5f9b188543aa64714c389e3c2b56b84232
+SHA256: 8c33a740689c5297f89a105255378b336e3f14ed49e520aec1f83c5e8352e2fc
+SHA512: d09634a53aea07911b0bc9388ee55ee8e04a4021b8359f37fe262b40aa2490ba20551b69ffcc6d8458d20e598b24ea0b3692523a0e0d064a2935b722cc8ed6cc
+Description: Lumen OS - Vzdalena pomoc
+ Jednoduche okno pro vzdalenou pomoc (jako Rychly pomocnik ve Windows):
+ "Nechat si pomoct" zpristupni obrazovku pomocnikovi (kazde pripojeni je
+ potreba potvrdit), "Pomoct nekomu" se pripoji k obrazovce jineho pocitace.
+
+Package: lumen-shell
+Architecture: amd64
+Version: 1.57
+Priority: optional
+Section: misc
+Maintainer: Lumen OS <lumen@localhost>
+Depends: libc6, libpam0g, procps, libgbm1, libseat1, libudev1, libinput10, libxkbcommon0, libdrm2, libpixman-1-0
+Filename: pool/main/lumen-shell_1.57_amd64.deb
+Size: 8132276
+MD5sum: 317e92f43b127e4aab0cdda4698d51cf
+SHA1: 7b4ad0e13afcfb1f07baf45c80e8014b60b99e5c
+SHA256: 4204ad38ec3b9b9503b31b9d4cb912de0d6beb15ca024e872d8a57e58247b776
+SHA512: 3df1cd0f2a42225785db00ee2d2ae5519a6b6ca0324c1897c29161c51f4e461b3f9ca3c6a7d33cfa9a7eb4961d036aab856631ed3c173496dd1ecbfe40f5f0fa
+Description: Lumen OS - Lumen Shell (experimentalni odlehcene prostredi)
+ Vlastni Wayland kompozitor a shell napsany od zakladu v Rustu (Smithay) -
+ odlehcena alternativa k bezne Plasme. Po instalaci se nabidne jako dalsi
+ relace na prihlasovaci obrazovce.
+

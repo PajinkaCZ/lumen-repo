@@ -1,0 +1,31 @@
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 18:26:26 +0000
+Label: Lumen OS
+Origin: Lumen OS
+Suite: stable
+MD5Sum:
+ f657f851a52eb1031cb2ee771b06f46f              144 Release
+ d014099e700e81effe506408ddebe659             7788 main/binary-all/Packages
+ 9baeaeae78ede321fab8cec1f1f0ba07             3594 main/binary-all/Packages.gz
+ d014099e700e81effe506408ddebe659             7788 main/binary-amd64/Packages
+ 9baeaeae78ede321fab8cec1f1f0ba07             3594 main/binary-amd64/Packages.gz
+SHA1:
+ 0f80d1d6d09dd373a0e82c1049782d31e8559b73              144 Release
+ 97e01e03103093f99a84b8add330240c2a51554a             7788 main/binary-all/Packages
+ bd59f6f7b7632d895ef69e09ef9eeb2366dc6533             3594 main/binary-all/Packages.gz
+ 97e01e03103093f99a84b8add330240c2a51554a             7788 main/binary-amd64/Packages
+ bd59f6f7b7632d895ef69e09ef9eeb2366dc6533             3594 main/binary-amd64/Packages.gz
+SHA256:
+ 87b193c15d39a9733d868cbae795469dec7f693037048d934e61515149c726d4              144 Release
+ f64e17361c1134ce750d547989e06a233ffb1f71b93a55bb39c6814bfa2583d0             7788 main/binary-all/Packages
+ fca1fbe563527c697f6b77548c3455ae4ef7d47fe135ca730095615abba70cf1             3594 main/binary-all/Packages.gz
+ f64e17361c1134ce750d547989e06a233ffb1f71b93a55bb39c6814bfa2583d0             7788 main/binary-amd64/Packages
+ fca1fbe563527c697f6b77548c3455ae4ef7d47fe135ca730095615abba70cf1             3594 main/binary-amd64/Packages.gz
+SHA512:
+ 0975e066b2a92491a46dd1cd44300766524f725104edb0a56fcc0c4a2a2a5cadfa9d625d7ede512c49e942a4e7b3381e375273210071ba03dbda099b664e7def              144 Release
+ 35d011e60911d0d6432936d5a97fd182f37c6cdb3d16f6e0286e44458729ae29047682c16c28ac09015f1da69ca4a99407d1c935349d5c6b35d9ed4ddea2ad15             7788 main/binary-all/Packages
+ dc346bcaae52238a0518c9dc1f882b29c9a863387e662778ba36d69a04dbacb7326d0f38334f8c34b02519ec9cb56ab26284b1be3cd32632b1f29b7b44d57303             3594 main/binary-all/Packages.gz
+ 35d011e60911d0d6432936d5a97fd182f37c6cdb3d16f6e0286e44458729ae29047682c16c28ac09015f1da69ca4a99407d1c935349d5c6b35d9ed4ddea2ad15             7788 main/binary-amd64/Packages
+ dc346bcaae52238a0518c9dc1f882b29c9a863387e662778ba36d69a04dbacb7326d0f38334f8c34b02519ec9cb56ab26284b1be3cd32632b1f29b7b44d57303             3594 main/binary-amd64/Packages.gz
